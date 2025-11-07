@@ -1,5 +1,0 @@
-{
-  "name": "smash-or-pass",
-  "private": true,
-  "workspaces": ["frontend", "backend"]
-}
